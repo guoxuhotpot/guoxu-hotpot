@@ -1,646 +1,933 @@
 <!doctype html>
 <html lang="zh-Hant">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#8e2428" />
-    <meta name="robots" content="index,follow,max-image-preview:large" />
-    <!-- Google Tag Manager -->
-    <script>
-      (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != "dataLayer" ? "&l=" + l : "";
-        j.async = true;
-        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-PHSNV5QQ");
-    </script>
-    <!-- End Google Tag Manager -->
-    <script>
-      document.documentElement.classList.add("js");
-      window.addEventListener("load", function () {
-        if (!window.__menuReady) {
-          document.documentElement.classList.remove("js");
-        }
-      });
-    </script>
-    <title>吃鍋指南｜鍋序火鍋攻略 — 民雄平價火鍋價位、時段與停車</title>
-    <meta
-      name="description"
-      content="一篇看懂中正大學附近的平價小火鍋：鍋序 170 元起、多數 190，16 種鍋物與三個分區怎麼挑，週六唯一中午時段 11:00 開鍋。"
-    />
-    <link
-      rel="canonical"
-      href="https://guoxuhotpot.github.io/guoxu-hotpot/guide.html"
-    />
-    <link
-      rel="alternate"
-      hreflang="zh-Hant"
-      href="https://guoxuhotpot.github.io/guoxu-hotpot/guide.html"
-    />
-    <link
-      rel="alternate"
-      hreflang="en"
-      href="https://guoxuhotpot.github.io/guoxu-hotpot/guide-en.html"
-    />
-    <link
-      rel="alternate"
-      hreflang="x-default"
-      href="https://guoxuhotpot.github.io/guoxu-hotpot/guide.html"
-    />
-    <meta property="og:site_name" content="鍋序 GUO XU HOT POT" />
-    <meta property="og:locale" content="zh_TW" />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://guoxuhotpot.github.io/guoxu-hotpot/guide.html"
-    />
-    <meta
-      property="og:title"
-      content="吃鍋指南｜民雄鍋序攻略：價位、分區、時段與停車"
-    />
-    <meta
-      property="og:description"
-      content="170 元起、多數 190。三個分區怎麼挑、週六唯一的 11:00 中午時段、店旁停車場步行 1 分鐘，一篇看完再出門。"
-    />
-    <meta
-      property="og:image"
-      content="https://guoxuhotpot.github.io/guoxu-hotpot/assets/og-image.jpg"
-    />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta
-      property="og:image:alt"
-      content="鍋序三鍋的生鮮食材配置照，附醬料、青蔥與辣椒"
-    />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
-    <link rel="apple-touch-icon" href="assets/favicon-180.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "鍋序吃鍋指南：價位、分區、營業時間與停車",
-        "url": "https://guoxuhotpot.github.io/guoxu-hotpot/guide.html",
-        "@id": "https://guoxuhotpot.github.io/guoxu-hotpot/guide.html#webpage",
-        "inLanguage": "zh-Hant",
-        "dateModified": "2026-12-03",
-        "isPartOf": {
-          "@type": "WebSite",
-          "@id": "https://guoxuhotpot.github.io/guoxu-hotpot/#website",
-          "name": "鍋序 GUO XU HOT POT",
-          "url": "https://guoxuhotpot.github.io/guoxu-hotpot/"
-        },
-        "about": {
-          "@type": "Restaurant",
-          "@id": "https://guoxuhotpot.github.io/guoxu-hotpot/#restaurant",
-          "name": "鍋序",
-          "servesCuisine": "火鍋",
-          "priceRange": "NT$170–250",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "三興村神農路186巷2-7號",
-            "addressLocality": "民雄鄉",
-            "addressRegion": "嘉義縣",
-            "postalCode": "621",
-            "addressCountry": "TW"
-          },
-          "telephone": "+886-5-272-2525",
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 23.5572127,
-            "longitude": 120.472024
-          },
-          "hasMenu": "https://guoxuhotpot.github.io/guoxu-hotpot/menu.html"
-        }
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#8e2428" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-PHSNV5QQ");
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <script>
+    document.documentElement.classList.add("js");
+    window.addEventListener("load", function () {
+      if (!window.__menuReady) {
+        document.documentElement.classList.remove("js");
       }
-    </script>
-  </head>
-  <body>
-    <noscript
-      ><iframe
-        src="https://www.googletagmanager.com/ns.html?id=GTM-PHSNV5QQ"
-        height="0"
-        width="0"
-        style="display: none; visibility: hidden"
-      ></iframe
-    ></noscript>
-    <a class="skip" href="#main">跳至主要內容</a>
+    });
+  </script>
 
-    <header class="header">
-      <div class="container navwrap">
-        <a href="index.html" class="logo" aria-label="鍋序首頁">
-          <img
-            src="assets/mascot-hero-74.png"
-            srcset="
-              assets/mascot-hero-74.png   74w,
-              assets/mascot-hero-148.png 148w
-            "
-            sizes="(max-width:680px) 44px, 40px"
-            width="40"
-            height="42"
-            alt="鍋序笑臉鍋吉祥物"
-          />
+  <title>鍋序吃鍋指南｜嘉義民雄火鍋推薦、餐點價格與用餐資訊</title>
 
-          <span>鍋序<small>GUO XU HOT POT</small></span>
-        </a>
+  <meta
+    name="description"
+    content="第一次來鍋序火鍋？這裡整理了16種鍋物推薦、170元起的餐點價格、內用自助吧、營業時間、停車資訊與用餐須知。位於嘉義民雄中正大學附近，歡迎一個人用餐或與朋友聚餐。"
+  />
+
+  <link
+    rel="canonical"
+    href="https://guoxuhotpot.github.io/guoxu-hotpot/guide.html"
+  />
+
+  <link
+    rel="alternate"
+    hreflang="zh-Hant"
+    href="https://guoxuhotpot.github.io/guoxu-hotpot/guide.html"
+  />
+
+  <link
+    rel="alternate"
+    hreflang="en"
+    href="https://guoxuhotpot.github.io/guoxu-hotpot/guide-en.html"
+  />
+
+  <link
+    rel="alternate"
+    hreflang="x-default"
+    href="https://guoxuhotpot.github.io/guoxu-hotpot/guide.html"
+  />
+
+  <meta property="og:site_name" content="鍋序 GUO XU HOT POT" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:type" content="website" />
+
+  <meta
+    property="og:url"
+    content="https://guoxuhotpot.github.io/guoxu-hotpot/guide.html"
+  />
+
+  <meta
+    property="og:title"
+    content="鍋序吃鍋指南｜第一次來鍋序就看這篇"
+  />
+
+  <meta
+    property="og:description"
+    content="16種鍋物任你挑選，最低170元起，內用還有自助吧。一起來看看鍋序的餐點推薦、營業時間與用餐資訊！"
+  />
+
+  <meta
+    property="og:image"
+    content="https://guoxuhotpot.github.io/guoxu-hotpot/assets/og-image.jpg"
+  />
+
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="鍋序火鍋的新鮮食材與鍋物介紹" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/favicon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Schema.org 結構化資料 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "鍋序吃鍋指南",
+    "description": "鍋序火鍋提供16種個人鍋物，本頁介紹餐點價格、鍋物推薦、營業時間、停車及用餐資訊。",
+    "url": "https://guoxuhotpot.github.io/guoxu-hotpot/guide.html",
+    "@id": "https://guoxuhotpot.github.io/guoxu-hotpot/guide.html#webpage",
+    "inLanguage": "zh-Hant",
+    "dateModified": "2026-12-10",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://guoxuhotpot.github.io/guoxu-hotpot/#website",
+      "name": "鍋序 GUO XU HOT POT",
+      "url": "https://guoxuhotpot.github.io/guoxu-hotpot/"
+    },
+    "about": {
+      "@type": "Restaurant",
+      "@id": "https://guoxuhotpot.github.io/guoxu-hotpot/#restaurant",
+      "name": "鍋序",
+      "servesCuisine": "火鍋",
+      "priceRange": "NT$170–250",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "三興村神農路186巷2-7號",
+        "addressLocality": "民雄鄉",
+        "addressRegion": "嘉義縣",
+        "postalCode": "621",
+        "addressCountry": "TW"
+      },
+      "telephone": "+886-5-272-2525",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 23.5572127,
+        "longitude": 120.472024
+      },
+      "hasMenu": "https://guoxuhotpot.github.io/guoxu-hotpot/menu.html"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Google Tag Manager noscript -->
+  <noscript>
+    <iframe
+      src="https://www.googletagmanager.com/ns.html?id=GTM-PHSNV5QQ"
+      height="0"
+      width="0"
+      style="display:none;visibility:hidden"
+    ></iframe>
+  </noscript>
+
+  <a class="skip" href="#main">跳至主要內容</a>
+
+  <!-- 網站導覽列 -->
+  <header class="header">
+    <div class="container navwrap">
+
+      <a href="index.html" class="logo" aria-label="鍋序首頁">
+        <img
+          src="assets/mascot-hero-74.png"
+          srcset="
+            assets/mascot-hero-74.png 74w,
+            assets/mascot-hero-148.png 148w
+          "
+          sizes="(max-width:680px) 44px, 40px"
+          width="40"
+          height="42"
+          alt="鍋序笑臉鍋吉祥物"
+        />
+        <span>鍋序<small>GUO XU HOT POT</small></span>
+      </a>
+
+      <a
+        class="open-now open-now--head"
+        href="index.html#hours"
+        aria-live="polite"
+      >
+        <span class="dot" aria-hidden="true"></span>
+        <span class="open-now-text">
+          平日晚間 17:00–21:30，週六 11:00–21:30
+        </span>
+        <span class="sr-only">，查看完整營業時間</span>
+      </a>
+
+      <nav id="nav" aria-label="網站選單">
+        <a href="index.html">首頁</a>
+        <a href="menu.html">菜單</a>
+        <a href="visit.html">怎麼來</a>
+        <a href="pot.html" class="nav-sub">鍋品介紹</a>
+        <a href="guide.html" aria-current="page" class="nav-sub">吃鍋指南</a>
+        <a href="environment.html" class="nav-sub">店內環境</a>
 
         <a
-          class="open-now open-now--head"
-          href="index.html#hours"
-          aria-live="polite"
-        >
-          <span class="dot" aria-hidden="true"></span>
-          <span class="open-now-text">
-            平日晚間 17:00–21:30，週六 11:00–21:30
-          </span>
-          <span class="sr-only">，看完整營業時間</span>
+          href="guide-en.html"
+          class="lang-switch"
+          lang="en"
+          aria-label="Switch to English version"
+        >EN</a>
+      </nav>
+
+      <a
+        class="header-cta"
+        href="https://www.google.com/maps/dir/?api=1&amp;destination=23.5572127,120.472024"
+        target="_blank"
+        rel="noopener"
+      >
+        導航 <span aria-hidden="true">↗</span>
+        <span class="sr-only">（另開新視窗）</span>
+      </a>
+
+      <button
+        type="button"
+        class="hamburger"
+        id="toggle"
+        aria-label="展開選單"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <span aria-hidden="true">☰</span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- 主要內容 -->
+  <main id="main" tabindex="-1">
+
+    <!-- 頁面標題 -->
+    <section class="page-head">
+      <div class="container">
+        <h1>
+          鍋序吃鍋指南｜<span class="nowrap">第一次來鍋序就看這篇</span>
+        </h1>
+
+        <p>
+          鍋序是一間位於嘉義民雄、中正大學附近的個人小火鍋店。
+          不論是一個人想簡單吃頓飯，還是和朋友相約聚餐，
+          都可以在這裡挑選自己喜歡的鍋物。
+          餐點最低170元起，內用還能享用自助吧，
+          讓大家吃得飽，也不用擔心荷包負擔太重。
+        </p>
+      </div>
+    </section>
+
+    <!-- 吉祥物與指南介紹 -->
+    <section class="section">
+      <div class="container guide-lead">
+
+        <picture>
+          <source
+            srcset="assets/mascot-transparent.webp"
+            type="image/webp"
+          />
+          <img
+            src="assets/mascot-transparent.png"
+            width="188"
+            height="195"
+            alt="鍋序笑臉鍋吉祥物"
+            loading="lazy"
+            decoding="async"
+          />
+        </picture>
+
+        <div>
+          <h2>第一次來鍋序？</h2>
+
+          <p>
+            還在猶豫今天要吃哪一鍋嗎？
+            鍋序準備了16種不同口味的火鍋，
+            從熟悉的原味、沙茶，到濃郁的起司牛奶鍋，
+            也有適合素食朋友的餐點。
+            我們整理了大家用餐前可能想知道的資訊，
+            包括餐點價格、鍋物推薦、營業時間及停車方式。
+            如果已經想好要吃什麼，也可以直接看看
+            <a class="ink-link" href="menu.html">完整菜單</a>！
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 章節快速導覽 -->
+    <section class="section guide-top">
+      <div class="container">
+        <nav class="menu-shortcut" aria-label="指南章節捷徑">
+          <a href="#price">餐點價格</a>
+          <a href="#soup">鍋物推薦</a>
+          <a href="#hours">營業時間</a>
+          <a href="#park">交通停車</a>
+          <a href="#rules">用餐須知</a>
+          <a href="#faq">常見問題</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 01 餐點價格 -->
+    <section class="section guide-body" id="price">
+      <div class="container">
+
+        <div class="section-top">
+          <div>
+            <span class="small-label">餐點價格</span>
+            <h2>不到200元，也能吃得飽飽的</h2>
+          </div>
+          <p>學生聚餐、日常晚餐，都能輕鬆享受一頓火鍋。</p>
+        </div>
+
+        <div class="visit-card">
+
+          <p>
+            鍋序目前提供<strong>16種個人鍋物</strong>，
+            價格介於<strong>170至250元</strong>，
+            多數鍋物為190元。
+            如果平常想找一間價格親民、又能吃飽的餐廳，
+            鍋序會是不錯的選擇。
+          </p>
+
+          <p>
+            內用除了火鍋本身，還可以免費享用自助吧。
+            白飯、王子麵、飲料、水果、布丁、地瓜片及小美冰淇淋
+            都可以自行取用。
+            吃完火鍋後，再來一球冰淇淋當作飯後甜點，
+            為這一餐畫下句點。
+          </p>
+
+          <p>
+            <strong>肉品選擇：</strong>
+            餐點以豬肉價格為基準，更換雞肉不需加價，
+            牛肉及羊肉加價10元，另外加肉則為30元。
+            鯛魚鍋與海鮮鍋的換肉方式，可於點餐時詢問店員。
+          </p>
+
+          <p>
+            <strong>素食餐點：</strong>
+            素食蔬菜鍋、田園番茄鍋及養身藥膳鍋，
+            每鍋皆為190元。
+          </p>
+
+          <p class="photo-note">
+            想知道每款鍋物的價格？
+            歡迎查看
+            <a class="ink-link" href="menu.html">完整菜單與加購價目表</a>。
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 鍋物推薦 -->
+    <section class="section" id="soup">
+      <div class="container">
+
+        <div class="section-top">
+          <div>
+            <span class="small-label">鍋物推薦</span>
+            <h2>今天想吃哪一鍋？</h2>
+          </div>
+          <p>16種鍋物、3種餐點分類，依照自己的口味慢慢挑。</p>
+        </div>
+
+        <div class="visit-card">
+
+          <h3>經典鍋物｜170–200元，共5種</h3>
+
+          <p>
+            如果是第一次來鍋序，可以先從經典鍋物開始挑選。
+            喜歡清爽口味的朋友，可以選擇原味鍋；
+            偏好沙茶香氣的朋友，不妨試試沙茶鍋。
+            如果今天想吃點辣的，麻辣鍋也是不錯的選擇。
+            喜歡魚肉或海鮮，則有鯛魚鍋和海鮮鍋可以選擇。
+          </p>
+
+          <h3>特色鍋物｜190–250元，共8種</h3>
+
+          <p>
+            平常吃膩了原味火鍋，想換個口味嗎？
+            黃金南瓜鍋帶有南瓜的自然甜味，
+            起司牛奶鍋適合喜歡濃郁奶香的朋友。
+            想吃點酸酸辣辣的，可以試試韓式泡菜鍋；
+            喜歡臭臭鍋的朋友，也有沙茶及麻辣口味可以挑選。
+          </p>
+
+          <h3>素食鍋物｜190元，共3種</h3>
+
+          <p>
+            和吃素的朋友一起聚餐，也不用擔心找不到適合的餐點。
+            鍋序提供素食蔬菜鍋、田園番茄鍋及養身藥膳鍋。
+            喜歡蔬菜的清甜、番茄的酸甜，
+            或是帶有藥膳香氣的湯頭，都可以依照自己的喜好挑選。
+          </p>
+
+          <p class="photo-note">
+            想看看不同鍋物的照片與特色？
+            歡迎瀏覽
+            <a class="ink-link" href="pot.html">鍋品介紹</a>
+            或
+            <a class="ink-link" href="menu.html">完整菜單</a>。
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 營業時間 -->
+    <section class="section" id="hours">
+      <div class="container">
+
+        <div class="section-top">
+          <div>
+            <span class="small-label">營業時間</span>
+            <h2>星期六中午也能來吃火鍋</h2>
+          </div>
+          <p>平日晚餐、週六午餐，都歡迎來鍋序坐坐。</p>
+        </div>
+
+        <div class="visit-card">
+
+          <p>
+            忙了一整天，下課或下班後想吃頓熱騰騰的火鍋，
+            鍋序從下午5點開始營業，
+            歡迎大家來店裡吃頓飯、和朋友聊聊天。
+          </p>
+
+          <p>
+            如果星期六想和家人、朋友約午餐，
+            鍋序從上午11點就開始營業，
+            不論是中午想吃火鍋，還是下午肚子餓了，
+            都可以安排時間過來。
+          </p>
+
+          <dl class="info-rows">
+
+            <div>
+              <dt>星期一至星期五</dt>
+              <dd><strong>17:00–21:30</strong></dd>
+            </div>
+
+            <div>
+              <dt>星期六</dt>
+              <dd><strong>11:00–21:30</strong></dd>
+            </div>
+
+            <div>
+              <dt>星期日</dt>
+              <dd><strong>17:00–21:30</strong></dd>
+            </div>
+
+          </dl>
+
+          <p class="photo-note">
+            如遇臨時公休或營業時間調整，
+            請留意鍋序的
+            <a class="ink-link" href="index.html#hours">營業資訊</a>
+            或官方社群公告。
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 交通及停車 -->
+    <section class="section" id="park">
+      <div class="container">
+
+        <div class="section-top">
+          <div>
+            <span class="small-label">交通與停車</span>
+            <h2>開車、騎車來都方便</h2>
+          </div>
+          <p>位於中正大學附近，店旁設有公共停車場。</p>
+        </div>
+
+        <div class="visit-card">
+
+          <p>
+            鍋序位於嘉義縣民雄鄉的神農路，
+            距離中正大學不遠。
+            不論是學生下課後想找地方吃晚餐，
+            還是附近居民想和家人一起用餐，
+            都很適合順路過來。
+          </p>
+
+          <p>
+            開車或騎機車前來的朋友，
+            可以使用<strong>店家旁的公共開放停車場</strong>。
+            停好車後步行約1分鐘，就能抵達鍋序。
+          </p>
+
+          <p>
+            第一次來店的朋友，可以直接在Google Maps搜尋「鍋序」，
+            或輸入下方地址進行導航。
+          </p>
+
+          <p>
+            <strong>店家地址：</strong><br />
+            621 嘉義縣民雄鄉三興村神農路186巷2-7號
+          </p>
+
+          <p>
+            <a
+              class="ink-link"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=23.5572127,120.472024"
+              target="_blank"
+              rel="noopener"
+            >開啟 Google Maps 導航</a>
+          </p>
+
+          <p class="photo-note">
+            更多交通路線與停車資訊，請參考
+            <a class="ink-link" href="visit.html">怎麼來</a>。
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 用餐須知 -->
+    <section class="section" id="rules">
+      <div class="container">
+
+        <div class="section-top">
+          <div>
+            <span class="small-label">用餐須知</span>
+            <h2>來鍋序用餐前的小提醒</h2>
+          </div>
+          <p>讓每位來店的朋友都能有愉快的用餐時光。</p>
+        </div>
+
+        <div class="visit-card">
+
+          <dl class="info-rows">
+
+            <div>
+              <dt>訂位方式</dt>
+              <dd>
+                目前不提供預約訂位服務，
+                採<strong>現場候位</strong>。
+                尖峰時段建議預留一些等候時間。
+              </dd>
+            </div>
+
+            <div>
+              <dt>用餐時間</dt>
+              <dd>
+                每組顧客的用餐時間為<strong>90分鐘</strong>。
+              </dd>
+            </div>
+
+            <div>
+              <dt>外食與飲料</dt>
+              <dd>
+                店內請勿攜帶外食及飲料，
+                內用顧客可以享用店內提供的自助吧。
+              </dd>
+            </div>
+
+            <div>
+              <dt>自助吧</dt>
+              <dd>
+                內用顧客可免費享用自助吧，
+                請依照自己的食量適量取用，
+                一起珍惜食物。
+              </dd>
+            </div>
+
+            <div>
+              <dt>外帶服務</dt>
+              <dd>
+                外帶與內用的鍋物價格相同。
+                歡迎現場點餐或致電
+                <a class="ink-link" href="tel:052722525">05-272-2525</a>。
+                自助吧僅供內用顧客享用。
+              </dd>
+            </div>
+
+            <div>
+              <dt>共鍋費用</dt>
+              <dd>
+                身高120公分以上，共鍋費為
+                <strong>每人100元</strong>，
+                可折抵單點加購費用。
+              </dd>
+            </div>
+
+          </dl>
+
+          <p class="photo-note">
+            詳細餐點價格及相關規定，請參考
+            <a class="ink-link" href="menu.html">菜單與用餐須知</a>。
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 常見問題 -->
+    <section
+      class="section section-last"
+      id="faq"
+      aria-labelledby="faq-h"
+    >
+      <div class="container">
+
+        <div class="section-top">
+          <div>
+            <span class="small-label">常見問題</span>
+            <h2 id="faq-h">第一次來店，你可能會想知道這些事</h2>
+          </div>
+          <p>整理大家用餐前經常詢問的問題。</p>
+        </div>
+
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary>一個人來吃火鍋可以嗎？大概需要多少錢？</summary>
+            <div class="faq-body">
+              <p>
+                當然可以！鍋序提供個人小火鍋，
+                一個人也能自在用餐。
+                鍋物最低<strong>170元起</strong>，
+                多數鍋物為190元，內用還能免費享用自助吧。
+                詳細價格可以參考
+                <a class="ink-link" href="menu.html">完整菜單</a>。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>鍋序有提供素食火鍋嗎？</summary>
+            <div class="faq-body">
+              <p>
+                有的！我們提供素食蔬菜鍋、田園番茄鍋
+                及養身藥膳鍋，每鍋皆為190元。
+                如果有其他飲食上的需求，
+                歡迎點餐時詢問店員。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>來鍋序吃飯需要提前訂位嗎？</summary>
+            <div class="faq-body">
+              <p>
+                目前不提供預約訂位服務，採現場候位。
+                如果是多人聚餐或尖峰用餐時段，
+                建議預留一些等候時間。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>星期六中午有營業嗎？</summary>
+            <div class="faq-body">
+              <p>
+                有的！星期六上午11點開始營業，
+                一直到晚上9點半。
+                其他日子則是下午5點開始營業。
+                詳細資訊請參考
+                <a class="ink-link" href="index.html#hours">營業時間</a>。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>鍋序附近有停車場嗎？</summary>
+            <div class="faq-body">
+              <p>
+                店家旁邊就有公共開放停車場，
+                汽車及機車皆可停放。
+                停好車後步行約1分鐘即可抵達。
+                更多資訊請參考
+                <a class="ink-link" href="visit.html">交通與停車資訊</a>。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>火鍋可以外帶嗎？價格會不一樣嗎？</summary>
+            <div class="faq-body">
+              <p>
+                可以！外帶與內用的鍋物價格相同，
+                歡迎直接到店點餐，或撥打
+                <a class="ink-link" href="tel:052722525">05-272-2525</a>
+                訂購。
+                不過自助吧僅供內用顧客享用。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>可以自己帶飲料或食物進去嗎？</summary>
+            <div class="faq-body">
+              <p>
+                店內禁止攜帶外食及飲料。
+                不過自助吧已提供飲料、點心及冰淇淋，
+                內用顧客可以自行取用。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>內用自助吧有哪些東西？需要另外付費嗎？</summary>
+            <div class="faq-body">
+              <p>
+                內用自助吧不需另外付費！
+                白飯、王子麵、飲料、水果、布丁、
+                地瓜片及小美冰淇淋都可以自行取用。
+                如果吃完火鍋還有點餓，
+                也可以再添一些白飯或麵食。
+                實際品項依現場供應為準。
+              </p>
+              <p>
+                歡迎看看
+                <a class="ink-link" href="environment.html">店內環境與自助吧介紹</a>。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>兩個人可以一起吃一鍋嗎？</summary>
+            <div class="faq-body">
+              <p>
+                可以共鍋。身高120公分以上，
+                共鍋費為每人100元，
+                可折抵單點加購費用。
+                如有其他共鍋相關問題，
+                歡迎於點餐時詢問店員。
+              </p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 頁面下方按鈕 -->
+    <div class="container">
+      <div class="page-cta">
+
+        <a class="main-btn" href="menu.html">
+          看完整菜單
         </a>
 
-        <nav id="nav" aria-label="網站選單">
-          <a href="index.html">首頁</a>
-          <a href="menu.html">菜單</a>
-          <a href="visit.html">怎麼來</a>
-          <a href="pot.html" class="nav-sub">鍋品介紹</a>
-          <a href="guide.html" aria-current="page" class="nav-sub">吃鍋指南</a>
-          <a href="environment.html" class="nav-sub">店內環境</a>
-          <a
-            href="guide-en.html"
-            class="lang-switch"
-            lang="en"
-            aria-label="Switch to English version"
-            >EN</a
-          >
+        <a class="outline-btn" href="pot.html">
+          探索更多鍋物
+        </a>
+
+        <a class="outline-btn" href="visit.html">
+          查地圖與停車
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- 網站頁尾 -->
+  <footer class="footer footer--deep">
+
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- 店家資訊 -->
+        <div class="footer-col footer-brand">
+
+          <a href="index.html" class="footer-logo">
+            <img
+              src="assets/mascot-hero-74.png"
+              srcset="
+                assets/mascot-hero-74.png 74w,
+                assets/mascot-hero-148.png 148w
+              "
+              sizes="40px"
+              width="40"
+              height="42"
+              alt=""
+              loading="lazy"
+            />
+            鍋序
+          </a>
+
+          <p class="footer-tagline">
+            好好吃一鍋，好好過一天。
+          </p>
+
+          <p class="footer-address">
+            621 嘉義縣民雄鄉三興村神農路186巷2-7號
+          </p>
+
+          <span class="footer-social">
+
+            <a
+              class="ig-qr"
+              href="https://www.instagram.com/hot_pot_03_20/"
+              target="_blank"
+              rel="noopener"
+              aria-label="前往鍋序火鍋 Instagram"
+            >
+              <img
+                src="assets/ig-qr.png"
+                alt="鍋序火鍋 Instagram QR Code"
+                width="400"
+                height="400"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+
+            <a
+              class="ig-qr line-qr"
+              href="https://lin.ee/pNhpsoc"
+              target="_blank"
+              rel="noopener"
+              aria-label="加入鍋序 LINE 官方帳號"
+            >
+              <img
+                src="assets/line-qr.png"
+                alt="鍋序 LINE 官方帳號 QR Code"
+                width="360"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+
+          </span>
+
+        </div>
+
+        <!-- 頁尾導覽 -->
+        <nav class="footer-col" aria-label="頁尾導覽">
+
+          <h2 class="footer-heading">快速導覽</h2>
+
+          <div class="footer-nav">
+            <a href="index.html">首頁</a>
+            <a href="menu.html">菜單</a>
+            <a href="visit.html">怎麼來</a>
+            <a href="pot.html" class="nav-sub">鍋品介紹</a>
+            <a href="guide.html" class="nav-sub">吃鍋指南</a>
+            <a href="environment.html" class="nav-sub">店內環境</a>
+          </div>
+
         </nav>
 
-        <a
-          class="header-cta"
-          href="https://www.google.com/maps/dir/?api=1&amp;destination=23.5572127,120.472024"
-          target="_blank"
-          rel="noopener"
-        >
-          導航 <span aria-hidden="true">↗</span
-          ><span class="sr-only">（另開新視窗）</span>
-        </a>
+        <!-- 頁尾營業時間 -->
+        <div class="footer-col">
 
-        <button
-          type="button"
-          class="hamburger"
-          id="toggle"
-          aria-label="展開選單"
-          aria-expanded="false"
-          aria-controls="nav"
-        >
-          <span aria-hidden="true">☰</span>
-        </button>
-      </div>
-    </header>
+          <h2 class="footer-heading">營業時間</h2>
 
-    <main id="main" tabindex="-1">
-      <!-- 臨時公告（預設隱藏）：只有改時間或臨時公休時才在這裡加 .notice-bar 一列，平常不放。樣式見 styles.css。 -->
+          <dl class="footer-hours">
 
-      <section class="page-head">
-        <div class="container">
-          <h1>
-            吃鍋指南｜<span class="nowrap">民雄火鍋攻略</span>：怎麼吃這一鍋
-          </h1>
-          <p>
-            鍋序在嘉義縣民雄鄉、中正大學旁，是一人一鍋的個人小火鍋。這篇把出發前該知道的價位、分區、營業時間、停車一次講完，三分鐘看完，就能決定這餐怎麼吃。
+            <div>
+              <dt>平日（一至五）</dt>
+              <dd>17:00–21:30</dd>
+            </div>
+
+            <div class="is-sat">
+              <dt>週六</dt>
+              <dd>11:00–21:30</dd>
+            </div>
+
+            <div>
+              <dt>週日</dt>
+              <dd>17:00–21:30</dd>
+            </div>
+
+          </dl>
+
+          <p class="footer-muted">
+            星期六中午也有營業
           </p>
-        </div>
-      </section>
 
-      <section class="section">
-        <div class="container guide-lead">
-          <picture>
-            <source srcset="assets/mascot-transparent.webp" type="image/webp" />
-            <img
-              src="assets/mascot-transparent.png"
-              width="188"
-              height="195"
-              alt="鍋序笑臉鍋吉祥物，鍋蓋上有笑臉"
-              loading="lazy"
-              decoding="async"
-            />
-          </picture>
-          <div>
-            <h2>這篇指南怎麼用</h2>
-            <p>
-              第一次想找中正大學平價火鍋，或煩惱中正大學一個人吃飯去哪裡，多半先問三件事：<strong>貴不貴、什麼時候有開、車停哪</strong>。這頁先講價錢，再講時段與停車，需要的細節再連到<a
-                class="ink-link"
-                href="menu.html"
-                >菜單頁</a
-              >與<a class="ink-link" href="visit.html">怎麼來頁</a
-              >。下面分成六段，也可以從捷徑直接跳。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section guide-top">
-        <div class="container">
-          <nav class="menu-shortcut" aria-label="指南章節捷徑">
-            <a href="#price">價位</a>
-            <a href="#soup">分區</a>
-            <a href="#hours">時段</a>
-            <a href="#park">停車</a>
-            <a href="#rules">規則</a>
-            <a href="#faq">常見問題</a>
-          </nav>
-        </div>
-      </section>
-
-      <section class="section guide-body" id="price">
-        <div class="container">
-          <div class="section-top">
-            <div>
-              <span class="small-label">價位</span>
-              <h2>一個人吃，170 元起、多數 190</h2>
-            </div>
-            <p>先把「會不會很貴」講清楚。</p>
-          </div>
-          <div class="visit-card">
-            <p>
-              全店 <strong>16 種鍋物</strong>，價位落在
-              <strong>170–250</strong>，<strong>多數是 190</strong
-              >。價格沒有藏起來，每一鍋多少錢，全寫在<a
-                class="ink-link"
-                href="menu.html"
-                >菜單頁的價目表</a
-              >上，出發前點開就能把自己那鍋的價格看清楚。
-            </p>
-            <p>
-              <strong>素食三款同價</strong
-              >：素食蔬菜鍋、田園番茄鍋、養身藥膳鍋都是
-              190，與葷食一樣，不選肉、不加肉，表上的數字就是實際價格。
-            </p>
-            <p>
-              <strong>換肉也講得明白</strong
-              >：豬肉為底價，雞肉不加價；換牛肉或羊肉各 +10，想再加肉是
-              +30。內用與外帶同價，不用算兩套帳。鯛魚、海鮮鍋物的換肉方式請現場確認。
-            </p>
-            <p class="photo-note">
-              逐項價目表在<a class="ink-link" href="menu.html">菜單頁</a>。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="soup">
-        <div class="container">
-          <div class="section-top">
-            <div>
-              <span class="small-label">分區</span>
-              <h2>三個分區：經典 5 鍋、特色 8 鍋、素食 3 鍋</h2>
-            </div>
-            <p>不確定吃哪鍋，先看分區。</p>
-          </div>
-          <div class="visit-card">
-            <p>
-              鍋序 16 種鍋物照菜單分成三個區：<strong>經典鍋物 170–200</strong
-              >（原味、沙茶、麻辣、鯛魚、海鮮；第一次來挑這一區最安全）、<strong
-                >特色鍋物 190–250</strong
-              >（沙茶臭臭、麻辣臭臭、韓式泡菜、黃金南瓜、起司牛奶等）、<strong
-                >素食鍋物 190</strong
-              >（素食蔬菜鍋、田園番茄鍋、養身藥膳鍋）。
-            </p>
-            <p>
-              想走熟悉鹹香選沙茶鍋，想要甜味湯頭選黃金南瓜，想走清淡點原味鍋——鍋物名字本身就是最直接的線索。16
-              種鍋物全部標價，沒有要現場才問的數字。
-            </p>
-            <p class="photo-note">
-              整張價目表與分區明細：<a class="ink-link" href="menu.html"
-                >菜單頁</a
-              >。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="hours">
-        <div class="container">
-          <div class="section-top">
-            <div>
-              <span class="small-label">時段</span>
-              <h2>星期六中午：唯一 11:00 開場的一天</h2>
-            </div>
-            <p>吃鍋不一定要等晚上。</p>
-          </div>
-          <div class="visit-card">
-            <p>
-              <strong>週六 11:00–21:30</strong
-              >，而且星期六是唯一有中午時段的一天。對在中正大學附近找「中午也吃得到的火鍋」的人來說，這一天最特別：午餐想吃鍋、或下午想提早吃，都要挑週六。
-            </p>
-            <p>
-              <strong>其餘各天（一～五、週日）都是平日晚間 17:00–21:30</strong
-              >。下課後、下班後的晚間時段到店，吃完一鍋剛剛好；行程抓在打烊前一段時間進店，會吃得比較從容。
-            </p>
-            <p class="photo-note">
-              逐日營業時間整理在
-              <a class="ink-link" href="index.html#hours">首頁的營業時間表</a>。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="park">
-        <div class="container">
-          <div class="section-top">
-            <div>
-              <span class="small-label">停車與走路</span>
-              <h2>店旁就是公共停車場，步行一分鐘</h2>
-            </div>
-            <p>「車停哪」這題很短，但很重要。</p>
-          </div>
-          <div class="visit-card">
-            <p>
-              <strong>店旁就有公共開放停車場</strong
-              >，機車與汽車皆可停放，下車<strong>步行約 1 分鐘</strong>就到。
-            </p>
-            <p>
-              導航直接搜「鍋序」或輸入地址：<strong>621嘉義縣民雄鄉三興村神農路186巷2-7號</strong>；座標
-              23.5572127,
-              120.472024，帶你到店門口。地圖、從中正大學出發的路線與更細的交通資訊，都整理在「怎麼來」頁。
-            </p>
-            <p class="photo-note">
-              地圖與交通細節：<a class="ink-link" href="visit.html">怎麼來頁</a
-              >。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="rules">
-        <div class="container">
-          <div class="section-top">
-            <div>
-              <span class="small-label">用餐規則</span>
-              <h2>不訂位、90 分鐘、外帶同價</h2>
-            </div>
-            <p>規則不多，但先知道更順。</p>
-          </div>
-          <div class="visit-card">
-            <dl class="info-rows">
-              <div>
-                <dt>訂位</dt>
-                <dd>
-                  <strong>不做訂位</strong>，現場候位為主，想到就直接過去排。
-                </dd>
-              </div>
-              <div>
-                <dt>用餐時間</dt>
-                <dd>
-                  <strong>90 分鐘</strong>，一人一鍋的節奏，慢慢吃綽綽有餘。
-                </dd>
-              </div>
-              <div>
-                <dt>外食飲料</dt>
-                <dd><strong>禁帶外食與飲料</strong>進店。</dd>
-              </div>
-              <div>
-                <dt>外帶</dt>
-                <dd>
-                  <strong>電話或現場皆可，無價差</strong>（電話 05-272-2525）。
-                </dd>
-              </div>
-              <div>
-                <dt>共鍋費</dt>
-                <dd>
-                  <strong>每人 100 元</strong>，可折抵單點加購；身高 120
-                  公分以上適用。
-                </dd>
-              </div>
-            </dl>
-            <p class="photo-note">
-              同樣的規則也列在
-              <a class="ink-link" href="menu.html">菜單頁的用餐須知</a>。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-last" id="faq" aria-labelledby="faq-h">
-        <div class="container">
-          <div class="section-top">
-            <div>
-              <span class="small-label">常見問題</span>
-              <h2 id="faq-h">最多人問的幾件事</h2>
-            </div>
-            <p>每一題只答已確認的事實，不猜。</p>
-          </div>
-          <div class="faq-list">
-            <details class="faq-item">
-              <summary>一個人來，大概花多少錢？</summary>
-              <div class="faq-body">
-                <p>
-                  價位
-                  <strong>170 元起、多數 190</strong
-                  >。想往上加：豬肉為底價、雞肉不加價，換牛肉或羊肉各 +10、加肉
-                  +30，內用外帶同價；鯛魚、海鮮鍋物換肉方式請現場確認。逐項價格見<a
-                    class="ink-link"
-                    href="menu.html"
-                    >菜單頁</a
-                  >。
-                </p>
-              </div>
-            </details>
-            <details class="faq-item">
-              <summary>素食者吃得到嗎？</summary>
-              <div class="faq-body">
-                <p>
-                  吃得到。素食三款：素食蔬菜鍋、田園番茄鍋、養身藥膳鍋，都是
-                  190，<strong>與葷食同價</strong>，不選肉也不加肉。
-                </p>
-              </div>
-            </details>
-            <details class="faq-item">
-              <summary>需要訂位嗎？</summary>
-              <div class="faq-body">
-                <p>
-                  不用。<strong>店裡不做訂位，以現場候位為主</strong>；用餐時間
-                  90 分鐘，行程留點彈性會更順。
-                </p>
-              </div>
-            </details>
-            <details class="faq-item">
-              <summary>星期六中午有開嗎？</summary>
-              <div class="faq-body">
-                <p>
-                  有。<strong>週六 11:00–21:30</strong
-                  >，而且是唯一有中午時段的一天；其餘日子都是 17:00
-                  開鍋。逐日時間見<a class="ink-link" href="index.html#hours"
-                    >首頁營業時間表</a
-                  >。
-                </p>
-              </div>
-            </details>
-            <details class="faq-item">
-              <summary>車要停哪裡？</summary>
-              <div class="faq-body">
-                <p>
-                  <strong>店旁就有公共開放停車場</strong
-                  >，機車、汽車皆可，下車步行約 1 分鐘。導航用座標 23.5572127,
-                  120.472024。
-                </p>
-              </div>
-            </details>
-            <details class="faq-item">
-              <summary>可以外帶嗎？會比較貴嗎？</summary>
-              <div class="faq-body">
-                <p>
-                  可以外帶，<strong>與內用同價、無價差</strong>。打電話（05-272-2525）或到現場點都可以。
-                </p>
-              </div>
-            </details>
-            <details class="faq-item">
-              <summary>可以帶飲料進店嗎？</summary>
-              <div class="faq-body">
-                <p>不行，<strong>店內禁帶外食與飲料</strong>。</p>
-              </div>
-            </details>
-            <details class="faq-item">
-              <summary>內用有自助吧嗎？</summary>
-              <div class="faq-body">
-                <p>
-                  有。內用自助吧免費含在鍋物裡、所有內用鍋物都不加價：飲料、水果、布丁、小美冰淇淋、地瓜片、王子麵與白飯都能取用，內用無限享用。外帶不提供，品項以現場供應為準。
-                </p>
-              </div>
-            </details>
-            <details class="faq-item">
-              <summary>兩個人可以共一鍋嗎？</summary>
-              <div class="faq-body">
-                <p>
-                  可以共鍋。<strong>共鍋費每人 100 元</strong
-                  >，可折抵單點加購；身高 120
-                  公分以上適用。其他共鍋細節請現場詢問店家。
-                </p>
-              </div>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <div class="container">
-        <div class="page-cta">
-          <a class="main-btn" href="menu.html">看完整菜單</a>
-          <a class="outline-btn" href="index.html">回鍋序首頁</a>
-          <a class="outline-btn" href="visit.html">查地圖與停車</a>
-        </div>
-      </div>
-    </main>
-
-    <footer class="footer footer--deep">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-col footer-brand">
-            <a href="index.html" class="footer-logo"
-              ><img
-                src="assets/mascot-hero-74.png"
-                srcset="
-                  assets/mascot-hero-74.png   74w,
-                  assets/mascot-hero-148.png 148w
-                "
-                sizes="40px"
-                width="40"
-                height="42"
-                alt=""
-                loading="lazy"
-              />鍋序</a
-            >
-            <p class="footer-tagline">好好吃一鍋，好好過一天。</p>
-            <p class="footer-address">621 嘉義縣民雄鄉三興村神農路186巷2-7號</p>
-            <span class="footer-social"
-              ><a
-                class="ig-qr"
-                href="https://www.instagram.com/hot_pot_03_20/"
-                target="_blank"
-                rel="noopener"
-                aria-label="掃描或點擊前往鍋序火鍋 Instagram（@hot_pot_03_20，另開新視窗）"
-                ><img
-                  src="assets/ig-qr.png"
-                  alt="鍋序火鍋 Instagram QR code（@hot_pot_03_20）"
-                  width="400"
-                  height="400"
-                  loading="lazy"
-                  decoding="async" /></a
-              ><a
-                class="ig-qr line-qr"
-                href="https://lin.ee/pNhpsoc"
-                target="_blank"
-                rel="noopener"
-                aria-label="掃描或點擊加入鍋序 LINE 好友（另開新視窗）"
-                ><img
-                  src="assets/line-qr.png"
-                  alt="鍋序 LINE 官方 QR code"
-                  width="360"
-                  height="360"
-                  loading="lazy"
-                  decoding="async" /></a
-            ></span>
-          </div>
-          <nav class="footer-col" aria-label="頁尾導覽">
-            <h2 class="footer-heading">快速導覽</h2>
-            <div class="footer-nav">
-              <a href="index.html">首頁</a><a href="menu.html">菜單</a
-              ><a href="visit.html">怎麼來</a
-              ><a href="pot.html" class="nav-sub">鍋品介紹</a
-              ><a href="guide.html" class="nav-sub">吃鍋指南</a
-              ><a href="environment.html" class="nav-sub">店內環境</a>
-            </div>
-          </nav>
-          <div class="footer-col">
-            <h2 class="footer-heading">開鍋營業時間</h2>
-            <dl class="footer-hours">
-              <div>
-                <dt>平日（一至五）</dt>
-                <dd>17:00–21:30</dd>
-              </div>
-              <div class="is-sat">
-                <dt>週六</dt>
-                <dd>11:00–21:30</dd>
-              </div>
-              <div>
-                <dt>週日</dt>
-                <dd>17:00–21:30</dd>
-              </div>
-            </dl>
-            <p class="footer-muted">週六全日供餐・唯一中午開鍋</p>
-            <p class="footer-muted">用餐 90 分鐘・免訂位・現場候位</p>
-          </div>
-          <div class="footer-col">
-            <h2 class="footer-heading">門市與停車</h2>
-            <p class="footer-phone">05-272-2525</p>
-            <p class="footer-muted">
-              店旁公共開放停車場，機車汽車皆可，步行約 1 分鐘
-            </p>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p class="footer-note">
-            © 2026 鍋序 GUO XU HOT POT・資訊更新：2026-12-03
+          <p class="footer-muted">
+            用餐90分鐘・現場候位
           </p>
-          <p class="footer-note">
-            平日晚間 17:00–21:30，週六 11:00–21:30・<a
-              class="ink-link"
-              href="index.html#hours"
-              >營業時間</a
-            >・<a class="ink-link" href="visit.html">怎麼來</a>
-          </p>
-        </div>
-      </div>
-    </footer>
 
-    <script src="script.js"></script>
-  </body>
+        </div>
+
+        <!-- 聯絡資訊 -->
+        <div class="footer-col">
+
+          <h2 class="footer-heading">門市與停車</h2>
+
+          <p class="footer-phone">
+            05-272-2525
+          </p>
+
+          <p class="footer-muted">
+            店旁設有公共開放停車場，
+            汽車、機車皆可停放，步行約1分鐘即可抵達。
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- 版權資訊 -->
+      <div class="footer-bottom">
+
+        <p class="footer-note">
+          © 2026 鍋序 GUO XU HOT POT・資訊更新：2026-12-10
+        </p>
+
+        <p class="footer-note">
+          <a class="ink-link" href="index.html#hours">營業時間</a>
+          ・
+          <a class="ink-link" href="visit.html">交通資訊</a>
+          ・
+          <a
+            class="ink-link"
+            href="https://lin.ee/pNhpsoc"
+            target="_blank"
+            rel="noopener"
+          >加入 LINE 好友</a>
+        </p>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
 </html>
